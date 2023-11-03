@@ -1,0 +1,1 @@
+Ik heb uit de backlog een nieuwe deeltaak gekozen, namelijk: Het maken van een online portaal voor OBA. Hiervoor wilde ik de inlogpagina maken, en opnieuw de familiepagina ontwerpen. 
